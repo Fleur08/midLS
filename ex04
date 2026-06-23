@@ -1,0 +1,5 @@
+c1r1s4% echo "ls -ltpd * | tr '\n' ', ' | sed 's/, $/\n/'" >midLS
+c1r1s4% cat midLS
+ls -ltpd * | tr '
+' ', ' | sed 's/, $/
+/'
